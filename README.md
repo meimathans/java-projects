@@ -35,7 +35,7 @@ This repository contains my Java projects.
 &nbsp;	java -cp ".;..\\mysql-connector-j-9.4.0.jar" MainMenu
 
 2\. Configure database
-  UDING JDBC
+  USING JDBC
 
 3\. Add environment variables for Twilio:
 
