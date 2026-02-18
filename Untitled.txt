@@ -1,0 +1,38 @@
+javac -cp ".;..\mysql-connector-j-9.4.0.jar" *.java
+
+
+java -cp ".;..\mysql-connector-j-9.4.0.jar" MainMenu
+
+
+//2nd part review:
+====================
+
+
+java -cp ".;lib/*;src" MainMenu
+
+javac -cp ".;lib/*" src\*.java
+
+
+
+C:\Program Files\Apache Software Foundation\Tomcat 9.0_Tomcat
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+javac -cp ".;../lib/*" *.java
+java -cp ".;../lib/*" FoodConnect
